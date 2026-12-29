@@ -1,0 +1,1257 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+.lux-home {
+    --lux-bg: #f4f1eb;
+    --lux-ink: #171815;
+    --lux-muted: #77776f;
+    --lux-gold: #b9975b;
+    --lux-gold-light: #d7c29b;
+    --lux-dark: #171916;
+    --lux-line: rgba(31, 32, 27, .14);
+    background: var(--lux-bg);
+    color: var(--lux-ink);
+    font-family: 'DM Sans', sans-serif;
+    overflow: hidden
+}
+
+.lux-home * {
+    box-sizing: border-box
+}
+
+.lux-home a {
+    color: inherit;
+    text-decoration: none
+}
+
+.lux-home button,
+.lux-home input,
+.lux-home select {
+    font: inherit
+}
+
+.lux-topbar {
+    height: 38px;
+    padding: 0 5.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #151713;
+    color: #c8c5bc;
+    font-size: 10px;
+    letter-spacing: .12em;
+    text-transform: uppercase
+}
+
+.lux-topbar-contact {
+    display: flex;
+    gap: 24px
+}
+
+.lux-topbar a {
+    color: #d8c8a6
+}
+
+.lux-header {
+    height: 88px;
+    padding: 0 5.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f6f1;
+    position: relative;
+    z-index: 5;
+    border-bottom: 1px solid rgba(0, 0, 0, .07)
+}
+
+.lux-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 230px
+}
+
+.lux-monogram {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--lux-gold);
+    color: var(--lux-gold);
+    display: grid;
+    place-items: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    letter-spacing: -.08em
+}
+
+.lux-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+
+.lux-brand-text strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    letter-spacing: .06em;
+    font-weight: 600
+}
+
+.lux-brand-text small {
+    font-size: 8px;
+    letter-spacing: .2em;
+    color: #888477
+}
+
+.lux-nav {
+    display: flex;
+    gap: 29px;
+    align-items: center
+}
+
+.lux-nav a {
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #55564f;
+    transition: color .2s
+}
+
+.lux-nav a:hover {
+    color: #a47c3b
+}
+
+.lux-header-cta {
+    font-size: 10px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--lux-gold);
+    padding: 9px 0;
+    color: #5f5139
+}
+
+.lux-header-cta span {
+    margin-left: 10px;
+    color: var(--lux-gold)
+}
+
+.lux-hero {
+    min-height: 650px;
+    height: min(760px, 78vw);
+    position: relative;
+    background: #24251f var(--lux-hero-image) center/cover no-repeat;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 70px 10.5%
+}
+
+.lux-hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(13, 15, 13, .84) 0%, rgba(14, 16, 14, .63) 44%, rgba(14, 16, 14, .08) 100%), linear-gradient(0deg, rgba(12, 14, 12, .4), transparent 45%)
+}
+
+.lux-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+    margin-top: -10px
+}
+
+.lux-kicker {
+    font-size: 9px;
+    letter-spacing: .22em;
+    font-weight: 700;
+    color: #9a7e4e;
+    margin: 0 0 20px;
+    text-transform: uppercase
+}
+
+.lux-kicker-light {
+    color: #d2bd94
+}
+
+.lux-kicker span {
+    display: inline-block;
+    width: 25px;
+    height: 1px;
+    background: currentColor;
+    vertical-align: middle;
+    margin-right: 10px
+}
+
+.lux-hero h1,
+.lux-section-head h2,
+.lux-philosophy h2,
+.lux-contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    letter-spacing: -.035em
+}
+
+.lux-hero h1 {
+    font-size: clamp(54px, 6.2vw, 88px);
+    line-height: 1.04;
+    margin: 0 0 22px
+}
+
+.lux-hero h1 em,
+.lux-section-head h2 em,
+.lux-philosophy h2 em,
+.lux-contact h2 em {
+    font-weight: 500;
+    color: #d4b77f
+}
+
+.lux-hero-copy {
+    max-width: 465px;
+    color: rgba(255, 255, 255, .77);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0
+}
+
+.lux-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 34px
+}
+
+.lux-button {
+    height: 49px;
+    padding: 0 21px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    font-size: 9px;
+    letter-spacing: .14em;
+    text-transform: uppercase
+}
+
+.lux-button-gold {
+    background: #b7955c;
+    color: #171815 !important
+}
+
+.lux-button-gold:hover {
+    background: #d0b27d
+}
+
+.lux-button-ghost {
+    border: 1px solid rgba(255, 255, 255, .45);
+    color: #fff
+}
+
+.lux-button-ghost:hover {
+    border-color: #d4b77f;
+    color: #e4d1aa
+}
+
+.lux-hero-caption {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 70px;
+    color: rgba(255, 255, 255, .65);
+    font-size: 8px;
+    letter-spacing: .2em
+}
+
+.lux-caption-rule {
+    width: 40px;
+    height: 1px;
+    background: var(--lux-gold)
+}
+
+.lux-hero-index {
+    position: absolute;
+    right: 5.5%;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    transform: rotate(90deg);
+    font-size: 9px;
+    letter-spacing: .15em;
+    color: rgba(255, 255, 255, .7)
+}
+
+.lux-hero-index i {
+    width: 48px;
+    height: 1px;
+    background: var(--lux-gold)
+}
+
+.lux-hero-property {
+    position: absolute;
+    right: 8%;
+    bottom: 42px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 17px 21px;
+    border-left: 1px solid var(--lux-gold);
+    background: rgba(18, 20, 17, .45);
+    backdrop-filter: blur(8px);
+    max-width: 260px
+}
+
+.lux-hero-property small {
+    font-size: 8px;
+    letter-spacing: .18em;
+    color: #d6bd8e
+}
+
+.lux-hero-property strong {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 17px
+}
+
+.lux-hero-property span {
+    font-size: 10px;
+    color: rgba(255, 255, 255, .7)
+}
+
+.lux-numbers {
+    padding: 40px 8%;
+    background: #f8f6f1;
+    display: grid;
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+    align-items: center;
+    border-bottom: 1px solid var(--lux-line)
+}
+
+.lux-number-intro p {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 1.35;
+    margin: 0
+}
+
+.lux-number-intro .lux-kicker {
+    margin-bottom: 10px
+}
+
+.lux-number {
+    min-height: 64px;
+    padding-left: 30px;
+    border-left: 1px solid var(--lux-line);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px
+}
+
+.lux-number strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 33px;
+    font-weight: 500;
+    color: #9d7b48
+}
+
+.lux-number span {
+    font-size: 9px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #77766f
+}
+
+.lux-featured,
+.lux-collection {
+    padding: 112px 8% 105px
+}
+
+.lux-section-head {
+    margin-bottom: 45px
+}
+
+.lux-section-head-split {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px
+}
+
+.lux-section-head h2 {
+    font-size: clamp(42px, 4.5vw, 62px);
+    line-height: 1.09;
+    margin: 0
+}
+
+.lux-section-note {
+    max-width: 310px;
+    color: #77766f;
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0 0 5px
+}
+
+.lux-featured-card {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    background: #eae6dc;
+    min-height: 440px
+}
+
+.lux-featured-image {
+    display: block;
+    min-height: 440px;
+    position: relative;
+    overflow: hidden;
+    background: #ccc
+}
+
+.lux-featured-image img,
+.lux-property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .7s
+}
+
+.lux-featured-image:hover img,
+.lux-property-image:hover img {
+    transform: scale(1.04)
+}
+
+.lux-image-label {
+    position: absolute;
+    left: 24px;
+    top: 24px;
+    padding: 10px 13px;
+    background: rgba(18, 20, 17, .75);
+    color: #e6d2ac;
+    font-size: 8px;
+    letter-spacing: .18em
+}
+
+.lux-featured-info {
+    padding: 54px 8% 42px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center
+}
+
+.lux-featured-info .lux-kicker {
+    margin-bottom: 17px
+}
+
+.lux-featured-info .lux-kicker span {
+    padding: 0 5px;
+    color: #b9975b
+}
+
+.lux-featured-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.1;
+    font-weight: 500;
+    margin: 0 0 13px
+}
+
+.lux-location {
+    font-size: 11px;
+    color: #817b6e;
+    margin: 0
+}
+
+.lux-featured-description {
+    font-size: 12px;
+    line-height: 1.85;
+    color: #6e6d65;
+    margin: 27px 0 30px;
+    max-width: 410px
+}
+
+.lux-featured-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--lux-line);
+    padding-top: 19px
+}
+
+.lux-featured-bottom div,
+.lux-property-foot div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.lux-featured-bottom small,
+.lux-property-foot small {
+    font-size: 8px;
+    letter-spacing: .16em;
+    color: #8b806d
+}
+
+.lux-featured-bottom strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500
+}
+
+.lux-round-link {
+    width: 43px;
+    height: 43px;
+    border: 1px solid #ad8b55;
+    display: grid;
+    place-items: center;
+    color: #8d6d3c;
+    font-size: 20px;
+    transition: all .2s
+}
+
+.lux-round-link:hover {
+    background: #ad8b55;
+    color: #fff
+}
+
+.lux-collection {
+    background: #ebe7de
+}
+
+.lux-collection .lux-section-head {
+    position: relative
+}
+
+.lux-collection .lux-section-note {
+    position: absolute;
+    right: 0;
+    bottom: 8px
+}
+
+.lux-filter-panel {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 12px;
+    background: #f8f6f1;
+    padding: 17px;
+    margin: 35px 0 20px;
+    border: 1px solid rgba(0, 0, 0, .06)
+}
+
+.lux-filter-panel label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0
+}
+
+.lux-filter-panel label span {
+    font-size: 8px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: #887b65
+}
+
+.lux-filter-panel input,
+.lux-filter-panel select {
+    width: 100%;
+    height: 42px;
+    border: 0;
+    border-bottom: 1px solid #cfc8ba;
+    background: transparent;
+    color: #282923;
+    outline: none;
+    font-size: 11px;
+    border-radius: 0
+}
+
+.lux-filter-panel input:focus,
+.lux-filter-panel select:focus {
+    border-bottom-color: #a9844b
+}
+
+.lux-reset {
+    align-self: end;
+    height: 42px;
+    padding: 0 16px;
+    background: #20231d;
+    color: #e5d2ac;
+    border: 0;
+    font-size: 9px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    cursor: pointer
+}
+
+.lux-results-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #77766f;
+    font-size: 10px;
+    margin: 22px 0
+}
+
+.lux-results-line strong {
+    color: #2a2b25
+}
+
+.lux-results-line button {
+    border: 0;
+    background: none;
+    color: #9a7846;
+    cursor: pointer;
+    font-size: 10px
+}
+
+.lux-property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px
+}
+
+.lux-property-card {
+    background: #f8f6f1;
+    min-width: 0
+}
+
+.lux-property-image {
+    height: 260px;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background: #d2cec4
+}
+
+.lux-property-number {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    text-shadow: 0 1px 5px #000
+}
+
+.lux-property-status {
+    position: absolute;
+    right: 13px;
+    top: 14px;
+    background: rgba(22, 24, 20, .82);
+    color: #e6d3ad;
+    padding: 8px 10px;
+    font-size: 8px;
+    letter-spacing: .13em;
+    text-transform: uppercase
+}
+
+.lux-property-body {
+    padding: 22px 22px 20px
+}
+
+.lux-property-type {
+    margin: 0 0 8px;
+    color: #9a7846;
+    font-size: 8px;
+    letter-spacing: .15em;
+    text-transform: uppercase
+}
+
+.lux-property-type span {
+    color: #777
+}
+
+.lux-property-body h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 1.15;
+    margin: 0 0 10px
+}
+
+.lux-property-location {
+    font-size: 10px;
+    color: #827e73;
+    margin: 0 0 23px
+}
+
+.lux-property-foot {
+    border-top: 1px solid var(--lux-line);
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.lux-property-foot strong {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 17px
+}
+
+.lux-property-arrow {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #b7955c;
+    color: #9b7844;
+    display: grid;
+    place-items: center;
+    font-size: 18px
+}
+
+.lux-property-arrow:hover {
+    background: #b7955c;
+    color: #fff
+}
+
+.lux-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 45px;
+    font-size: 10px;
+    color: #68685f
+}
+
+.lux-pagination button {
+    height: 39px;
+    padding: 0 15px;
+    border: 1px solid #c4bdaf;
+    background: transparent;
+    color: #36372f;
+    cursor: pointer;
+    font-size: 9px;
+    letter-spacing: .08em;
+    text-transform: uppercase
+}
+
+.lux-pagination button:disabled {
+    opacity: .4;
+    cursor: not-allowed
+}
+
+.lux-state {
+    padding: 45px;
+    text-align: center;
+    background: rgba(255, 255, 255, .45);
+    color: #77766f;
+    font-size: 12px
+}
+
+.lux-state h3 {
+    font-family: 'Playfair Display', serif;
+    color: #252720;
+    font-weight: 500;
+    font-size: 27px;
+    margin: 0 0 8px
+}
+
+.lux-state p {
+    margin: 0 0 14px
+}
+
+.lux-state button {
+    background: #242720;
+    color: #e7d6b5;
+    border: 0;
+    padding: 12px 18px;
+    cursor: pointer
+}
+
+.lux-state-error {
+    color: #9c5148
+}
+
+.lux-philosophy {
+    position: relative;
+    background: #191c17;
+    color: #fff;
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 9%;
+    overflow: hidden
+}
+
+.lux-philosophy-title,
+.lux-philosophy-copy {
+    position: relative;
+    z-index: 1
+}
+
+.lux-philosophy h2 {
+    font-size: clamp(39px, 4.2vw, 59px);
+    line-height: 1.13;
+    margin: 0
+}
+
+.lux-philosophy-copy {
+    align-self: end;
+    padding-bottom: 7px
+}
+
+.lux-philosophy-copy p {
+    font-size: 12px;
+    line-height: 2;
+    color: rgba(255, 255, 255, .68);
+    margin: 0 0 17px
+}
+
+.lux-inline-link {
+    display: inline-flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+    color: #d4b77f;
+    font-size: 9px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #94784b;
+    padding-bottom: 9px
+}
+
+.lux-philosophy-mark {
+    position: absolute;
+    right: 3%;
+    bottom: -115px;
+    font-family: 'Playfair Display', serif;
+    font-size: 330px;
+    color: rgba(255, 255, 255, .025);
+    letter-spacing: -.12em;
+    pointer-events: none
+}
+
+.lux-contact {
+    background: #f8f6f1;
+    padding: 105px 10%;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 15%;
+}
+
+.lux-contact h2 {
+    font-size: clamp(45px, 5vw, 68px);
+    line-height: 1.07;
+    margin: 0 0 19px
+}
+
+.lux-contact h2 em {
+    color: #a8844e
+}
+
+.lux-contact-main>p:not(.lux-kicker) {
+    max-width: 440px;
+    color: #77766f;
+    font-size: 12px;
+    line-height: 1.9
+}
+
+.lux-contact-email {
+    display: inline-block;
+    color: #937243;
+    border-bottom: 1px solid #c0a77b;
+    padding-bottom: 7px;
+    margin-top: 20px;
+    font-size: 12px
+}
+
+.lux-contact-details {
+    border-left: 1px solid var(--lux-line);
+    padding-left: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 21px
+}
+
+.lux-contact-label {
+    font-size: 8px;
+    letter-spacing: .2em;
+    color: #9a7846;
+    margin-bottom: 4px
+}
+
+.lux-contact-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.lux-contact-details small {
+    font-size: 8px;
+    letter-spacing: .16em;
+    color: #9a8e79
+}
+
+.lux-contact-details a,
+.lux-contact-details p {
+    font-size: 12px;
+    color: #36372f;
+    margin: 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere
+}
+
+.lux-footer {
+    background: #151713;
+    color: #fff;
+    padding: 34px 5.5% 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 18px
+}
+
+.lux-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px
+}
+
+.lux-footer-brand .lux-monogram {
+    width: 37px;
+    height: 37px
+}
+
+.lux-footer>p {
+    font-size: 10px;
+    color: #8d8e85;
+    text-align: center
+}
+
+.lux-footer-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 22px
+}
+
+.lux-footer-links a {
+    font-size: 9px;
+    color: #d7c6a4;
+    letter-spacing: .08em;
+    text-transform: uppercase
+}
+
+.lux-footer-bottom {
+    grid-column: 1/-1;
+    border-top: 1px solid rgba(255, 255, 255, .12);
+    padding-top: 17px;
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    color: #77796f;
+    font-size: 8px;
+    letter-spacing: .1em;
+    text-transform: uppercase
+}
+
+@media(max-width:1050px) {
+    .lux-nav {
+        gap: 16px
+    }
+
+    .lux-nav a {
+        font-size: 9px
+    }
+
+    .lux-brand {
+        min-width: auto
+    }
+
+    .lux-header-cta {
+        font-size: 8px
+    }
+
+    .lux-property-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .lux-filter-panel {
+        grid-template-columns: 2fr 1fr 1fr
+    }
+
+    .lux-reset {
+        height: 40px
+    }
+
+    .lux-numbers {
+        padding-left: 5%;
+        padding-right: 5%
+    }
+
+    .lux-number {
+        padding-left: 18px
+    }
+}
+
+@media(max-width:760px) {
+    .lux-topbar {
+        padding: 0 5%;
+        font-size: 8px
+    }
+
+    .lux-topbar-contact {
+        gap: 10px
+    }
+
+    .lux-header {
+        height: auto;
+        min-height: 76px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px
+    }
+
+    .lux-brand-text strong {
+        font-size: 14px
+    }
+
+    .lux-nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        padding: 7px 0 2px;
+        gap: 22px
+    }
+
+    .lux-nav a {
+        white-space: nowrap
+    }
+
+    .lux-header-cta {
+        margin-left: auto
+    }
+
+    .lux-hero {
+        height: 680px;
+        min-height: 0;
+        padding: 65px 7%;
+        background-position: 58% center
+    }
+
+    .lux-hero h1 {
+        font-size: clamp(48px, 11vw, 72px)
+    }
+
+    .lux-hero-copy {
+        font-size: 12px;
+        max-width: 390px
+    }
+
+    .lux-hero-actions {
+        flex-wrap: wrap
+    }
+
+    .lux-hero-caption {
+        margin-top: 55px
+    }
+
+    .lux-hero-property {
+        right: 7%;
+        bottom: 20px;
+        left: 7%;
+        max-width: none
+    }
+
+    .lux-hero-index {
+        display: none
+    }
+
+    .lux-numbers {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        padding: 31px 7%
+    }
+
+    .lux-number-intro {
+        grid-column: 1/-1
+    }
+
+    .lux-number {
+        padding-left: 15px;
+        min-height: 48px
+    }
+
+    .lux-number:nth-child(2n) {
+        border-left: 0;
+        padding-left: 0
+    }
+
+    .lux-number strong {
+        font-size: 28px
+    }
+
+    .lux-featured,
+    .lux-collection {
+        padding: 72px 6%
+    }
+
+    .lux-section-head-split {
+        display: block
+    }
+
+    .lux-section-note {
+        margin-top: 20px
+    }
+
+    .lux-featured-card {
+        grid-template-columns: 1fr
+    }
+
+    .lux-featured-image {
+        min-height: 300px;
+        height: 300px
+    }
+
+    .lux-featured-info {
+        padding: 32px 7%
+    }
+
+    .lux-featured-info h3 {
+        font-size: 35px
+    }
+
+    .lux-collection .lux-section-head {
+        margin-bottom: 32px
+    }
+
+    .lux-collection .lux-section-note {
+        position: static
+    }
+
+    .lux-filter-panel {
+        grid-template-columns: 1fr 1fr;
+        padding: 15px
+    }
+
+    .lux-search-field {
+        grid-column: 1/-1
+    }
+
+    .lux-reset {
+        align-self: end
+    }
+
+    .lux-property-grid {
+        grid-template-columns: 1fr;
+        gap: 17px
+    }
+
+    .lux-property-image {
+        height: 250px
+    }
+
+    .lux-philosophy {
+        padding: 72px 7%;
+        grid-template-columns: 1fr;
+        gap: 27px
+    }
+
+    .lux-philosophy-copy {
+        max-width: 540px
+    }
+
+    .lux-contact {
+        padding: 72px 7%;
+        grid-template-columns: 1fr;
+        gap: 37px
+    }
+
+    .lux-contact-details {
+        padding-left: 20px
+    }
+
+    .lux-footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 28px 6% 18px
+    }
+
+    .lux-footer>p {
+        display: none
+    }
+
+    .lux-footer-links {
+        gap: 12px
+    }
+
+    .lux-footer-bottom {
+        font-size: 7px;
+        gap: 12px
+    }
+
+    .lux-footer-bottom span:last-child {
+        text-align: right
+    }
+}
+
+@media(max-width:420px) {
+    .lux-topbar>span {
+        max-width: 145px;
+        line-height: 1.4
+    }
+
+    .lux-topbar-contact {
+        font-size: 7px;
+        flex-direction: column;
+        gap: 2px
+    }
+
+    .lux-header-cta {
+        font-size: 7px
+    }
+
+    .lux-monogram {
+        width: 36px;
+        height: 36px
+    }
+
+    .lux-brand-text strong {
+        font-size: 12px
+    }
+
+    .lux-brand-text small {
+        font-size: 7px
+    }
+
+    .lux-button {
+        width: 100%;
+        justify-content: space-between
+    }
+
+    .lux-filter-panel {
+        grid-template-columns: 1fr
+    }
+
+    .lux-search-field {
+        grid-column: auto
+    }
+
+    .lux-results-line {
+        align-items: flex-start;
+        gap: 12px
+    }
+
+    .lux-pagination {
+        gap: 10px
+    }
+
+    .lux-pagination button {
+        padding: 0 9px;
+        font-size: 8px
+    }
+
+    .lux-footer {
+        grid-template-columns: 1fr
+    }
+
+    .lux-footer-links {
+        justify-content: flex-start
+    }
+
+    .lux-footer-bottom {
+        grid-column: 1;
+        flex-direction: column
+    }
+
+    .lux-footer-bottom span:last-child {
+        text-align: left
+    }
+}
